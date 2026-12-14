@@ -18,7 +18,7 @@ COPY index.html vite.config.js ./
 
 RUN npm run build
 
-FROM nginx/nginx-unprivileged:stable-alpine@sha256:00dd7b9d89a7683b2681184cbaa9535aa98d93d3a138ddd9ad323a16f000e35c AS runtime
+FROM nginx/nginx-unprivileged:stable-alpine@sha256:4d4a6da0f8f556d28219a23cf9560936a6c340575989adb5446e56847bf74829 AS runtime
 
 COPY config/nginx/default.conf.template  /etc/nginx/templates/default.conf.template
 
